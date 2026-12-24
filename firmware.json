@@ -3,8 +3,7 @@
     "version": "2.00.01",
     "file": "firmware/BLE-Bridge-2.00.01-OTA.bin",
     "size": 1026928,
-    "sha256": "3035ac1925d068f9519bb5b3b45a9b2f69dba71ea37a6943117bb6e077f9013a
-"
+    "sha256": "3035ac1925d068f9519bb5b3b45a9b2f69dba71ea37a6943117bb6e077f9013a"
   },
   "bridge_classic": {
     "version": "0.9.2",
