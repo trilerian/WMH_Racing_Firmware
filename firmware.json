@@ -15,7 +15,7 @@
     "version": "1.056",
     "file": "firmware/RPM-Apprentice-1.056-OTA.bin",
     "size": 751584,
-    "sha256": "afcf2b5d7fd444031262d642fd9eb6e31513d246671b89953e26d8d982687624"
+    "sha256": "926787acf59ad260bec24bf0e4a4d635a14202e7a69ba4b4273d013b2537b1f9"
   },
   "lipo_buffer": {
     "version": "1.0.2",
